@@ -444,7 +444,6 @@ def print_sensitivity(company: CompanyFinancials, params: DCFParams) -> None:
     print(f"Base Stage-1 FCF Growth: {params.stage1_growth:.1%} | Market Price: ${company.share_price:.2f}")
 
     header = "WACC \\ g_term | " + " | ".join(f"{tg:>7.1%}" for tg in tg_vals)
-|---|
     print("-" * len(header))
     for wacc, row in matrix:
         cells = " | ".join(f"${v:>6.1f}" if v is not None else "    N/A" for v in row)
